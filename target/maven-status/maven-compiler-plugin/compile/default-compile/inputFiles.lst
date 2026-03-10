@@ -1,0 +1,8 @@
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/repository/TopicRepository.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/controller/TopicController.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/dto/TopicDTO.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/entity/Topic.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/ForoHubApplication.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/config/SecurityConfig.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/service/TopicService.java
+/workspaces/Foro-Hub-ALURA-LATAM/src/main/java/com/forohub/config/ExceptionHandlerConfig.java
